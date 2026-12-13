@@ -1,0 +1,5 @@
+تمرين - Android Java
+Package: com.sajid.tamreen
+App name: تمرين
+Breathing: inhale 4s, hold 2s mandatory, exhale 6s.
+Daily reminder notifications with user-selected time.
